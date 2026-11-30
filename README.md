@@ -9,7 +9,6 @@ This repository contains configurations for:
 - **Neovim** - Modern Vim-based editor with Lua configuration
 - **AeroSpace** - macOS tiling window manager
 - **opencode** - AI coding assistant configuration
-- **Ghostty** - Terminal emulator configuration
 - **Rex** - Terminal multiplexer configuration and pane navigation
 - **Claude Code** - AI coding assistant settings, status line and skills
 
@@ -54,13 +53,6 @@ Located in `home/.config/opencode/` - Configuration for the [opencode](https://o
 - MCP server configurations (Playwright, Pencil)
 - Browser automation settings
 - Tool integrations
-
-### Ghostty
-
-Located in `home/.config/ghostty/` - Configuration for the [Ghostty](https://ghostty.org) terminal emulator.
-
-Ghostty loads this file via the XDG configuration path:
-`~/.config/ghostty/config.ghostty`
 
 ### Rex
 
@@ -111,7 +103,6 @@ Entries in `~/.claude` are linked one by one; existing files are moved to `<name
 - [Neovim](https://neovim.io/) (v0.9+)
 - [AeroSpace](https://nikitabobko.github.io/AeroSpace/)
 - [opencode](https://opencode.ai)
-- [Ghostty](https://ghostty.org)
 - [Rex](https://www.superlogical.com/rex/docs)
 - [Claude Code](https://code.claude.com)
 - [jq](https://jqlang.org)

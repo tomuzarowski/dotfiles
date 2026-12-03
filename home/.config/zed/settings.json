@@ -7,34 +7,20 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
-  "project_panel": {
-    "dock": "right",
-  },
-  "outline_panel": {
-    "dock": "right",
-  },
-  "collaboration_panel": {
-    "dock": "right",
-  },
   "agent": {
     "dock": "left",
     "favorite_models": [],
     "model_parameters": [],
   },
+  "base_keymap": "VSCode",
+  "buffer_font_size": 16,
+  "collaboration_panel": {
+    "dock": "right",
+  },
+  "format_on_save": "on",
   "git_panel": {
     "dock": "right",
   },
-  "relative_line_numbers": "enabled",
-  "base_keymap": "VSCode",
-  "theme": "Tokyo Night",
-  "vim_mode": true,
-  "ui_font_size": 16,
-  "buffer_font_size": 16,
-  "toolbar": {
-    "breadcrumbs": false,
-    "quick_actions": false,
-  },
-  "format_on_save": "on",
   "languages": {
     "Twig": {
       "format_on_save": "on",
@@ -44,4 +30,18 @@
       },
     },
   },
+  "outline_panel": {
+    "dock": "right",
+  },
+  "project_panel": {
+    "dock": "right",
+  },
+  "relative_line_numbers": "enabled",
+  "theme": "Tokyo Night",
+  "toolbar": {
+    "breadcrumbs": false,
+    "quick_actions": false,
+  },
+  "ui_font_size": 16,
+  "vim_mode": true,
 }

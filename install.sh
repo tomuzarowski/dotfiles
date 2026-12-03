@@ -96,6 +96,26 @@ if [ -d "$DOTFILES_DIR/home/.claude" ]; then
   done
 fi
 
+# Keep ~/.config/zed real so Stow links individual config files and leaves
+# Zed's local databases, conversations and temporary files outside the repo
+if [ -d "$DOTFILES_DIR/home/.config/zed" ]; then
+  mkdir -p "$HOME/.config/zed"
+  for path in "$DOTFILES_DIR"/home/.config/zed/*; do
+    [ -e "$path" ] || continue
+    rel=${path#"$DOTFILES_DIR/home/"}
+    target="$HOME/$rel"
+    if [ -e "$target" ] && [ ! -L "$target" ]; then
+      backup="$target.backup-$(date +%Y%m%d%H%M%S)"
+      while [ -e "$backup" ] || [ -L "$backup" ]; do
+        backup="$backup-1"
+      done
+      warn "Backing up existing file: $target -> $backup"
+      mv "$target" "$backup"
+      backed_up_dirs+=("$rel")
+    fi
+  done
+fi
+
 info "Creating symlinks with GNU Stow..."
 cd "$DOTFILES_DIR"
 stow -t ~ home

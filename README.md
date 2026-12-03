@@ -11,6 +11,7 @@ This repository contains configurations for:
 - **opencode** - AI coding assistant configuration
 - **Rex** - Terminal multiplexer configuration and pane navigation
 - **Claude Code** - AI coding assistant settings, status line and skills
+- **Zed** - Code editor settings and keymap
 
 ## Components
 
@@ -77,6 +78,14 @@ Located in `home/.claude/` - Configuration for [Claude Code](https://code.claude
 
 The `autoMode` block in `settings.json` describes private projects, so a git clean filter (`.gitattributes`) strips it from commits while keeping it in the local file. The filter also sorts keys, since Claude Code reorders them when it saves settings. `install.sh` configures the filter; run it on a new machine before committing.
 
+### Zed
+
+Located in `home/.config/zed/` - Configuration for [Zed](https://zed.dev):
+- `settings.json` - Editor settings (Vim mode, Tokyo Night theme, panel layout, formatting)
+- `keymap.json` - Custom keybindings
+
+`~/.config/zed` also holds Zed's local databases, conversations and temporary files, so it stays a real directory and Stow links only the configuration files above.
+
 ## Installation
 
 1. Clone the repository:
@@ -91,7 +100,7 @@ cd ~/.dotfiles
 ```
 
 This will install Homebrew, [GNU Stow](https://www.gnu.org/software/stow/) and [jq](https://jqlang.org) if needed, then create symlinks from `home/.config/` into `~/.config/` via Stow.
-Entries in `~/.claude` are linked one by one; existing files are moved to `<name>.backup-<timestamp>` first.
+Entries in `~/.claude` and `~/.config/zed` are linked one by one; existing files are moved to `<name>.backup-<timestamp>` first.
 
 3. Install Neovim plugins:
    - Launch Neovim, lazy.nvim will automatically install plugins
@@ -105,6 +114,7 @@ Entries in `~/.claude` are linked one by one; existing files are moved to `<name
 - [opencode](https://opencode.ai)
 - [Rex](https://www.superlogical.com/rex/docs)
 - [Claude Code](https://code.claude.com)
+- [Zed](https://zed.dev)
 - [jq](https://jqlang.org)
 - Git
 

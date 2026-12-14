@@ -4,13 +4,11 @@ return {
 	lazy = false,
 	priority = 1000,
 	opts = {
-		variant = "dawn",
-		-- variant = "main",
+		variant = "auto",
+		dark_variant = "main",
 		styles = { transparency = true },
 	},
 	config = function(_, opts)
-		vim.o.background = "light"
-		-- vim.o.background = "dark"
 		require("rose-pine").setup(opts)
 		vim.cmd.colorscheme("rose-pine")
 	end,

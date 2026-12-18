@@ -37,7 +37,11 @@
     "dock": "right",
   },
   "relative_line_numbers": "enabled",
-  "theme": "Bearded Theme OLED (Experimental)",
+  "theme": {
+    "mode": "system",
+    "dark": "Bearded Theme OLED (Experimental)",
+    "light": "Bearded Theme feat. Melle Julie Light",
+  },
   "toolbar": {
     "breadcrumbs": false,
     "quick_actions": false,

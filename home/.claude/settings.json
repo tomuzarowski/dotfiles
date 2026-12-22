@@ -19,11 +19,6 @@
       "effortLevel": "medium"
     }
   },
-  "permissions": {
-    "allow": [
-      "mcp__pencil"
-    ]
-  },
   "statusLine": {
     "command": "bash ~/.claude/statusline-command.sh",
     "type": "command"
